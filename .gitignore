@@ -10,9 +10,10 @@
 !.yarn/releases
 !.yarn/versions
 
-# testing
+# Unreleased demos
 /coverage
 ts-vs-js
+github-clone-repo*
 
 # next.js
 /.next/
